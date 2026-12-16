@@ -1,0 +1,36 @@
+system: "base24"
+name: "Mountain Dew"
+slug: "mountain-dew"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- chilled bottle-glass & foam neutral ramp ---
+  base00: "#061509" # Bottle Glass Night  - default background
+  base01: "#102A16" # Chilled Can Shade   - lighter background
+  base02: "#07703C" # Emerald Label Green - selection background
+  base03: "#5F8065" # Frosted Pine Mist   - comments / muted
+  base04: "#94C93D" # Classic Dew Lime    - dark foreground
+  base05: "#EAF7DC" # Carbonated Foam     - default foreground
+  base06: "#F4FBEA" # Ice Mist Cream      - light foreground
+  base07: "#FFFFFF" # Logo Crest White    - brightest foreground
+
+  # --- citrus-soda & alpine flare accents ---
+  base08: "#ED1A37" # Dew Logo Red        - red / error
+  base09: "#FF8A2A" # LiveWire Citrus     - orange / constants
+  base0A: "#D8E84A" # Electric Lemon      - yellow / classes / warning
+  base0B: "#94C93D" # Classic Dew Lime    - green / strings / success
+  base0C: "#35D991" # Baja Mint           - cyan / support
+  base0D: "#1C8F58" # Alpine Spruce       - blue / functions / info
+  base0E: "#FF6B1A" # Tangerine Surge     - magenta / keywords / accent
+  base0F: "#B8F24A" # Neon Zest           - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#030A04" # Deep Cooler Shadow  - darker background
+  base11: "#000000" # Midnight Void       - darkest background
+  base12: "#FF3B4F" # Code Red Spark      - bright red
+  base13: "#F2F65A" # Voltage Lemon       - bright yellow
+  base14: "#B8F24A" # Neon Zest           - bright green
+  base15: "#6AF0B4" # Glacier Baja        - bright cyan
+  base16: "#38B66B" # Summit Emerald      - bright blue
+  base17: "#FF8A2A" # LiveWire Citrus     - bright magenta

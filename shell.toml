@@ -1,0 +1,133 @@
+# Mountain Dew • bottle green surfaces and citrus edges
+
+[bar]
+background = "#061509"
+background-alpha = 0.95
+text = "#EAF7DC"
+active = "#FF3B4F"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#94C93D #D8E84A #ED1A37 #94C93D 45deg"
+active-border-foreground = "#B8F24A #D8E84A 45deg"
+
+[controls]
+normal-color = "#EAF7DC"
+normal-fill-alpha = 0.04
+normal-border = "#5F8065"
+normal-border-width = 1
+normal-border-alpha = 0.65
+hover-cursor-color = "#F4FBEA"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#35D991"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.9
+focus-color = "#FFFFFF"
+focus-fill-alpha = 0.08
+focus-border = "#94C93D"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#FFFFFF"
+selected-fill-alpha = 0.17
+selected-border = "#B8F24A"
+selected-border-width = "0 0 0 3"
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.25
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#061509"
+background-alpha = 0.965
+text = "#EAF7DC"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+
+[tooltip]
+background = "#102A16"
+background-alpha = 0.97
+text = "#EAF7DC"
+border = "#94C93D"
+border-alpha = 1.0
+
+[notifications]
+background = "#061509"
+background-alpha = 0.965
+text = "#EAF7DC"
+border = "hyprland.active-border"
+border-alpha = 1.0
+countdown = "#35D991"
+border-width = 2
+
+[launcher]
+background = "#061509"
+background-alpha = 0.965
+text = "#EAF7DC"
+border = "hyprland.active-border"
+border-alpha = 1.0
+scrim = "#030A04"
+scrim-alpha = 0.62
+selected-background = "#07703C"
+selected-background-alpha = 1.0
+selected-text = "#FFFFFF"
+selected-border = "#B8F24A"
+selected-border-alpha = 1.0
+border-width = 2
+selected-border-width = "0 0 0 3"
+
+[menu]
+background = "#061509"
+background-alpha = 0.965
+text = "#EAF7DC"
+border = "hyprland.active-border"
+border-alpha = 1.0
+scrim = "#030A04"
+scrim-alpha = 0.62
+selected-background = "#07703C"
+selected-background-alpha = 1.0
+selected-text = "#FFFFFF"
+selected-border = "#B8F24A"
+selected-border-alpha = 1.0
+border-width = 2
+selected-border-width = "0 0 0 3"
+
+[polkit]
+background = "#061509"
+background-alpha = 0.96
+text = "#EAF7DC"
+text-error = "#FF3B4F"
+border = "hyprland.active-border"
+border-error = "#ED1A37"
+border-alpha = 1.0
+scrim = "#061509"
+scrim-alpha = 0.62
+accent = "#94C93D"
+
+[lock]
+background = "#061509"
+background-alpha = 0.96
+text = "#EAF7DC"
+placeholder = "#94C93D"
+text-error = "#FF3B4F"
+border = "#5F8065"
+border-active = "hyprland.active-border"
+border-error = "#ED1A37"
+border-alpha = 1.0
+selection = "#94C93D"
+selection-alpha = 0.45
+
+[image-picker]
+text = "#EAF7DC"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 1.0
+unselected-border = "#5F8065"
+unselected-border-alpha = 0.74

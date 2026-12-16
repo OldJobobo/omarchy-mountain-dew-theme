@@ -1,0 +1,97 @@
+# Mountain Dew — Brand-inspired citrus-emerald Base24 dark palette.
+# Every value mirrors mountain-dew-base24.yaml with zero drift; colors.toml
+# is canonical and Omarchy generates app configs from it.
+mode = "dark"
+
+accent = "#94C93D"               # base0B Classic Dew Lime
+active_border_color = "#94C93D"
+active_tab_background = "#07703C"
+cursor = "#B8F24A"               # base0F Neon Zest
+selection = "#07703C"            # base02 Emerald Label Green
+selection_foreground = "#FFFFFF" # base07 Logo Crest White
+selection_background = "#07703C" # base02 Emerald Label Green
+muted = "#5F8065"                # base03 Frosted Pine Mist
+
+bg = "#061509"
+background = "#061509"           # base00 Bottle Glass Night
+lighter_bg = "#102A16"
+lighter_background = "#102A16"   # base01 Chilled Can Shade
+dark_bg = "#030A04"
+dark_background = "#030A04"      # base10 Deep Cooler Shadow
+darker_bg = "#000000"
+darker_background = "#000000"    # base11 Midnight Void
+
+fg = "#EAF7DC"
+foreground = "#EAF7DC"           # base05 Carbonated Foam
+dark_fg = "#94C93D"
+dark_foreground = "#94C93D"      # base04 Classic Dew Lime
+light_fg = "#F4FBEA"
+light_foreground = "#F4FBEA"     # base06 Ice Mist Cream
+bright_fg = "#FFFFFF"
+bright_foreground = "#FFFFFF"    # base07 Logo Crest White
+
+red = "#ED1A37"                  # base08 Dew Logo Red
+orange = "#FF8A2A"               # base09 LiveWire Citrus
+yellow = "#D8E84A"               # base0A Electric Lemon
+green = "#94C93D"                # base0B Classic Dew Lime
+cyan = "#35D991"                 # base0C Baja Mint
+blue = "#1C8F58"                 # base0D Alpine Spruce
+magenta = "#FF6B1A"              # base0E Tangerine Surge
+purple = "#FF6B1A"               # base0E Tangerine Surge
+brown = "#B8F24A"                # base0F Neon Zest
+
+bright_red = "#FF3B4F"           # base12 Code Red Spark
+bright_yellow = "#F2F65A"        # base13 Voltage Lemon
+bright_green = "#B8F24A"         # base14 Neon Zest
+bright_cyan = "#6AF0B4"          # base15 Glacier Baja
+bright_blue = "#38B66B"          # base16 Summit Emerald
+bright_magenta = "#FF8A2A"       # base17 LiveWire Citrus
+bright_purple = "#FF8A2A"        # base17 LiveWire Citrus
+
+hyprland_active_border = "rgba(94C93Dff) rgba(D8E84Aff) rgba(ED1A37ee) rgba(94C93Dff) 45deg"
+hyprland_inactive_border = "rgba(1A4525cc)"
+
+# Base24 metadata mirror
+base00 = "#061509"
+base01 = "#102A16"
+base02 = "#07703C"
+base03 = "#5F8065"
+base04 = "#94C93D"
+base05 = "#EAF7DC"
+base06 = "#F4FBEA"
+base07 = "#FFFFFF"
+base08 = "#ED1A37"
+base09 = "#FF8A2A"
+base0A = "#D8E84A"
+base0B = "#94C93D"
+base0C = "#35D991"
+base0D = "#1C8F58"
+base0E = "#FF6B1A"
+base0F = "#B8F24A"
+base10 = "#030A04"
+base11 = "#000000"
+base12 = "#FF3B4F"
+base13 = "#F2F65A"
+base14 = "#B8F24A"
+base15 = "#6AF0B4"
+base16 = "#38B66B"
+base17 = "#FF8A2A"
+
+# ANSI mirror for consumers that read color0-color15. Keep in step with the
+# semantic keys above.
+color0 = "#061509"
+color1 = "#ED1A37"
+color2 = "#94C93D"
+color3 = "#D8E84A"
+color4 = "#1C8F58"
+color5 = "#FF6B1A"
+color6 = "#35D991"
+color7 = "#EAF7DC"
+color8 = "#5F8065"
+color9 = "#FF3B4F"
+color10 = "#B8F24A"
+color11 = "#F2F65A"
+color12 = "#38B66B"
+color13 = "#FF8A2A"
+color14 = "#6AF0B4"
+color15 = "#FFFFFF"
